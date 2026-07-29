@@ -1,0 +1,11 @@
+ansible-navigator:
+  execution-environment:
+    enabled: true
+    container-engine: podman
+    image: quay.io/ansible/creator-ee:latest
+    volume-mounts:
+      - src: /home/devops/.ssh
+        dest: /home/devops/.ssh
+        options: Z
+  playbook-artifact:
+    enable: false

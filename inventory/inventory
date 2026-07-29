@@ -1,0 +1,18 @@
+[balancer]
+#node2
+192.168.56.102
+
+[dev]
+192.168.56.103
+
+[prod]
+192.168.56.104 ansible-user=devops
+192.168.56.105 ansible-user=devops
+#serverc
+
+[test]
+#serverd
+192.168.56.104
+
+[webservers:children]
+prod
